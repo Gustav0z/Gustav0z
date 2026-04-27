@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./solar-system.svg" alt="solar system" width="100%"/>
+  <img src="./moon.svg" alt="moon" width="100%"/>
 </p>
